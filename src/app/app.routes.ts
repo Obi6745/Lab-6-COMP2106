@@ -1,0 +1,14 @@
+import { Routes } from '@angular/router';
+import { Home } from './components/home/home';
+import { Books } from './components/books/books';
+import { Register } from './components/register/register';
+import { Login } from './components/login/login';
+
+// routes array lists all the url mapping to corresponding components
+// paths do NOT include leading slash /
+export const routes: Routes = [
+    { path: '', title: 'Home', component: Home },
+    { path: 'books', title: 'Books', component: Books },
+    { path: 'register', title: 'Register', component: Register },
+    { path: 'login', title: 'Login', component: Login }
+];
